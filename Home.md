@@ -13,3 +13,6 @@ The presentations can be found here: </br>
 Die Presentationen können hier nochmal runtergeladen werden: </br>
 
 [Makeathon  Presentations.zip](https://github.com/ActiMakeathon-2023/Onboarding/files/13422996/Makeathon.Presentations.zip)
+[100XXX_QD_AFT-CAR_Durch_de_Master (2).docx](https://github.com/ActiMakeathon-2023/Onboarding/files/13425339/100XXX_QD_AFT-CAR_Durch_de_Master.2.docx)
+
+Master word file: 
